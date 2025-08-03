@@ -1,0 +1,22 @@
+E 75362[J/mol] Activation energy
+A 16.96e12[1/h] Frequency factor
+Uk 1300[W/m^2/K] Overall heat-transfer coefficient
+ke 0.559[W/m/K] Thermal conductivity mixture
+T0 312[K] Inlet temperature
+Ta0 273[K] Inlet temperature of the coolant
+dHrx -84666[J/mol] Heat of reaction
+v0 0.1[mol/s]/cpoxide0 Total flow rate
+u0 v0/(pi*Ra^2) Average flow velocity
+cpoxide0 rho_poxide/M_poxide/9[1] Propylene oxide concentration, inlet
+cH2O0 rho_H2O/M_H2O*(7/9)[1] Water concentration, inlet
+Ra 0.1[m] Reactor radius
+L 1[m] Reactor length
+M_poxide 58.095[g/mol] Molar weight, propylene oxide
+M_H2O 18[g/mol] Molar weight, water
+M_pglycol 76.095[g/mol] Molar weight, propylene glycol
+rho_poxide 830[kg/m^3] Density, propylene oxide
+rho_H2O 1000[kg/m^3] Density, water
+rho_pglycol 1040[kg/m^3] Density, propylene glycol
+myref_H2O 1e-3[Pa*s] Reference dynamic viscosity, water
+Tref_my 293[K] Reference temperature viscosity
+cpm_H2O 75.36[J/mol/K] Molar heat capacity, water
